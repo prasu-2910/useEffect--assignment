@@ -7,7 +7,7 @@ function Counter() {
     if (count !== 0 && count % 3 === 0) {
       alert(`The current number ${count} is divisible by 3`);
     }
-  }, [count]); // 👈 runs only when count changes
+  }, [count]); 
 
   return (
     <div>
