@@ -1,11 +1,11 @@
-//import Student from "./Student"
-//function App(){
-  //return(
+import Counter from "./Counter";
 
-import MyComponent from "./mycomponent";
+function App() {
+  return (
+    <div>
+      <Counter />
+    </div>
+  );
+}
 
-  function App(){
-    return(<MyComponent/>)
-
-  }
-  export default App;
+export default App;
